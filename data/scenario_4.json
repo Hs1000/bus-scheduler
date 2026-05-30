@@ -1,0 +1,70 @@
+
+{
+  "scenario_id": "scenario_4",
+
+  "scenario_name": "Operator Heavy Fleet",
+
+  "description": "KPN dominates the fleet and moderate congestion tests operator-level fairness.",
+
+  "weights": {
+
+    "individual": 1.0,
+
+    "operator": 3.0,
+
+    "overall": 1.0
+  },
+
+  "buses": [
+
+    {
+      "bus_id": "bus-BK-01",
+      "operator": "kpn",
+      "direction": "forward",
+      "departure_time": "19:00"
+    },
+
+    {
+      "bus_id": "bus-BK-02",
+      "operator": "kpn",
+      "direction": "forward",
+      "departure_time": "19:01"
+    },
+
+    {
+      "bus_id": "bus-BK-03",
+      "operator": "kpn",
+      "direction": "forward",
+      "departure_time": "19:02"
+    },
+
+    {
+      "bus_id": "bus-BK-04",
+      "operator": "kpn",
+      "direction": "forward",
+      "departure_time": "19:03"
+    },
+
+    {
+      "bus_id": "bus-BK-05",
+      "operator": "kpn",
+      "direction": "forward",
+      "departure_time": "19:04"
+    },
+
+    {
+      "bus_id": "bus-KB-01",
+      "operator": "freshbus",
+      "direction": "backward",
+      "departure_time": "19:00"
+    },
+
+    {
+      "bus_id": "bus-KB-02",
+      "operator": "flixbus",
+      "direction": "backward",
+      "departure_time": "19:01"
+    }
+
+  ]
+}

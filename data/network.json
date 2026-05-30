@@ -1,0 +1,64 @@
+
+{
+  "route_id": "blr_kochi",
+
+  "route_name": "Bengaluru to Kochi Corridor",
+
+  "speed_kmph": 60,
+
+  "battery_range_km": 240,
+
+  "charge_duration_minutes": 25,
+
+  "total_route_distance_km": 540,
+
+  "endpoints": {
+    "start": "Bengaluru",
+    "end": "Kochi"
+  },
+
+  "stations": [
+
+    {
+      "station_id": "A",
+
+      "station_name": "Station A",
+
+      "distance_from_start": 100,
+
+      "chargers": 1
+    },
+
+    {
+      "station_id": "B",
+
+      "station_name": "Station B",
+
+      "distance_from_start": 220,
+
+      "chargers": 1
+    },
+
+    {
+      "station_id": "C",
+
+      "station_name": "Station C",
+
+      "distance_from_start": 320,
+
+      "chargers": 1
+    },
+
+    {
+      "station_id": "D",
+
+      "station_name": "Station D",
+
+      "distance_from_start": 440,
+
+      "chargers": 1
+    }
+
+  ]
+}
+
